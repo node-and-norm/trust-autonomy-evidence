@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "For the November 1, 2026 editorial preprint, use the preferred citation below and DOI 10.5281/zenodo.23852566. DOI 10.5281/zenodo.23423847 identifies the separate October 10 edition. Repository release v0.18.0 is unchanged."
+message: "Cite the November 8, 2026 unstamped preprint using the preferred citation below (DOI 10.5281/zenodo.24061609). Earlier editions have their own DOIs. The software release remains v0.18.0."
 title: "Trust, Autonomy, and Evidence"
 type: software
 version: 0.18.0
@@ -13,6 +13,9 @@ url: "https://github.com/node-and-norm/trust-autonomy-evidence/releases/tag/v0.1
 license: Apache-2.0
 abstract: "A research repository defining evidence for justified reliance and practical human control, with synthetic validation, versioned public-case reconstruction, a formal literature search, a full methods manuscript, journal-style figures and tables, claim traceability, and executable integrity audits."
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24061609"
+    description: "November 8, 2026 editorial preprint on Zenodo, version 2026-11-08-unstamped"
   - type: doi
     value: "10.5281/zenodo.23852566"
     description: "Editorial preprint revision dated and published on Zenodo 2026-11-01"
@@ -34,12 +37,12 @@ identifiers:
 preferred-citation:
   type: article
   title: "From Formal Authority to Practical Human Control: A traceable method for reconstructing human control in automated decisions"
-  version: "2026-11-01"
+  version: "2026-11-08-unstamped"
   year: 2026
-  date-released: 2026-11-01
-  doi: "10.5281/zenodo.23852566"
+  date-released: 2026-11-08
+  doi: "10.5281/zenodo.24061609"
   authors:
     - family-names: Banasihan
       given-names: Mark Julius
       orcid: "https://orcid.org/0009-0001-8121-2878"
-  url: "https://doi.org/10.5281/zenodo.23852566"
+  url: "https://doi.org/10.5281/zenodo.24061609"

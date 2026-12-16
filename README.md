@@ -26,7 +26,7 @@ What evidence shows that a person could understand a consequential decision, int
 
 [November 8 main preprint](paper/revisions/2026-11-08/preprint_two_column.pdf) · [Companion supplement](paper/revisions/2026-11-08/preprint_supplement.pdf) · [Plain-English historical study book](notebooks/historical-study/00_READ_FIRST.ipynb) · [Revision and submission status](paper/revisions/2026-11-08/README.md)
 
-The November 8 revision is available in this repository; the earlier November 1 edition is deposited on Zenodo. The main PDF is the corrected local compilation without a submission watermark; the supplement is also locally compiled. Earlier processed-file provenance remains historical and does not establish public announcement or acceptance. The November 1 DOI badge above identifies the older deposited edition, not this revision. This editorial update does not establish new validation.
+The [November 8 Zenodo deposit](https://doi.org/10.5281/zenodo.24061609) identifies the current preprint, version `2026-11-08-unstamped`. The November 1 badge links to the earlier edition. The repository contains the corrected local compilation without a submission watermark and its locally compiled supplement. Historical processing records do not establish arXiv announcement or acceptance. This editorial update leaves the validation status unchanged.
 
 ## Choose a notebook
 
@@ -45,7 +45,7 @@ Older paper folders retain their historical “current” or “latest” wordin
 | Evidence type | Three selected historical cases, synthetic test cases and separately recorded AI experiments. [Evidence register](RESEARCH_STATUS.md) |
 | Version | Version: 0.18.0, released October 16, 2026. Current paper: November 8 editorial revision (21-page main + 15-page supplement). [Version guide](docs/current-review.md#versions-and-publication) |
 | License | [Apache-2.0](LICENSE), with [existing attribution](NOTICE). |
-| Cite | [November 1 deposited edition: 10.5281/zenodo.23852566](https://doi.org/10.5281/zenodo.23852566) · [citation metadata](CITATION.cff) |
+| Cite | [November 8 preprint on Zenodo, 10.5281/zenodo.24061609](https://doi.org/10.5281/zenodo.24061609) · [Citation metadata](CITATION.cff) |
 
 The approved additional reassessment leaves all three cases **Unresolved**, conditional on the retained judgments. Independent reliability, contemporary AI transfer and institutional effectiveness remain unestablished. [Results and limits](RESEARCH_STATUS.md#approved-reassessment-and-preserved-results).
 
@@ -89,7 +89,7 @@ Author authorization, selected personal reading and independent verification hav
 
 ## Cite the paper
 
-The following entry renders the existing preferred citation in [CITATION.cff](CITATION.cff). The November paper and repository v0.18.0 retain their separate identities. [Publication receipt](docs/zenodo-publication-2026-11-01.md), [repository release](https://github.com/node-and-norm/trust-autonomy-evidence/releases/tag/v0.18.0).
+Use the [preferred citation](CITATION.cff) below for the November 8 preprint. If you used the [November 1 edition](https://doi.org/10.5281/zenodo.23852566), cite its own DOI. The [November 1 publication receipt](docs/zenodo-publication-2026-11-01.md) covers that earlier deposit. The [software release](https://github.com/node-and-norm/trust-autonomy-evidence/releases/tag/v0.18.0) remains v0.18.0.
 
 ```bibtex
 @misc{banasihan2026practicalcontrol,
@@ -97,16 +97,17 @@ The following entry renders the existing preferred citation in [CITATION.cff](CI
   title = {From Formal Authority to Practical Human Control: A traceable method for reconstructing human control in automated decisions},
   year = {2026},
   month = nov,
-  doi = {10.5281/zenodo.23852566},
-  url = {https://doi.org/10.5281/zenodo.23852566},
-  note = {Preprint. Editorial revision, November 1, 2026}
+  version = {2026-11-08-unstamped},
+  doi = {10.5281/zenodo.24061609},
+  url = {https://doi.org/10.5281/zenodo.24061609},
+  note = {Zenodo preprint. Editorial revision, November 8, 2026}
 }
 ```
 
 <details>
 <summary>Earlier editions, technical history and the complete prior entry</summary>
 
-The [complete prior README](README-2026-11-03.md) preserves the entry text at [audit commit 78e672e](https://github.com/node-and-norm/trust-autonomy-evidence/tree/78e672ec6ab416c5e55525f2d40322727f7f645d). It retains the artifact catalog, figures, release history, commands and earlier citations. Use the [current review guide](docs/current-review.md) for the November paper and its later publication receipt.
+The [complete prior README](README-2026-11-03.md) preserves the entry text at [audit commit 78e672e](https://github.com/node-and-norm/trust-autonomy-evidence/tree/78e672ec6ab416c5e55525f2d40322727f7f645d). It retains the artifact catalog, figures, release history, commands and earlier citations. Use the [current review guide](docs/current-review.md) to identify each edition and its corresponding DOI.
 
 - [Current research status](RESEARCH_STATUS.md)
 - [Material claims and evidence](CLAIMS.md)

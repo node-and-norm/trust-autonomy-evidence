@@ -1,6 +1,6 @@
 # Review the current TAE paper
 
-Start with the **November 8, 2026 editorial revision** of *From Formal Authority to Practical Human Control*: a 21-page main paper and 15-page companion supplement. The preserved findings and methods-phase limits remain unchanged. [Revision and submission status](../paper/revisions/2026-11-08/README.md). The November 1 DOI remains the identity of the older deposited edition.
+Start with the **November 8, 2026 editorial revision** of *From Formal Authority to Practical Human Control*: a 21-page main paper and 15-page companion supplement. The preserved findings and methods-phase limits remain unchanged. [Revision and submission status](../paper/revisions/2026-11-08/README.md). Cite the [November 8 Zenodo preprint](https://doi.org/10.5281/zenodo.24061609) if you used this revision.
 
 [Start with the plain-English case guide](../notebooks/historical-study/00_READ_FIRST.ipynb). The current main PDF is the corrected local compilation without a submission watermark. The supplement and identical local-main copy remain preserved. Earlier processed-file provenance is historical and does not mean public announcement or acceptance.
 
@@ -21,15 +21,15 @@ Start with the **November 8, 2026 editorial revision** of *From Formal Authority
 
 | Artifact | Date and identity | Scope |
 | :--- | :--- | :--- |
-| Latest editorial revision | November 8, 2026. [Revision record](../paper/revisions/2026-11-08/README.md) | 21-page main and 15-page supplement available in this repository. No public arXiv identifier or new DOI asserted. |
+| Latest editorial revision | November 8, 2026. [DOI 10.5281/zenodo.24061609](https://doi.org/10.5281/zenodo.24061609) | Version `2026-11-08-unstamped`. The [revision record](../paper/revisions/2026-11-08/README.md) covers the 21-page paper and 15-page supplement. |
 | Earlier DOI-deposited editorial preprint | November 1, 2026. [DOI 10.5281/zenodo.23852566](https://doi.org/10.5281/zenodo.23852566) | Earlier deposited manuscript. [Publication receipt](zenodo-publication-2026-11-01.md) |
 | Approved reassessment edition | Revised October 10 and published October 16, 2026. [DOI 10.5281/zenodo.23423847](https://doi.org/10.5281/zenodo.23423847) | Earlier manuscript and preserved public supplement. [Archive](../paper/revisions/2026-10-10/README.md) |
 | Repository release | October 16, 2026. [v0.18.0](https://github.com/node-and-norm/trust-autonomy-evidence/releases/tag/v0.18.0) | Methods demonstration and initial Jev phase closeout. [Release notes](../release/v0.18.0-release-notes.md) |
 | Historical preprint | [v0.17.0 and DOI 10.5281/zenodo.22970968](https://doi.org/10.5281/zenodo.22970968) | Earlier paper, findings and review instructions. [Historical entry](../paper/preprints/README.md) |
 
-The sealed November archive preserves observations recorded before the Zenodo deposit. Its README and verification record therefore precede the publication receipt. Read the [later receipt](zenodo-publication-2026-11-01.md) for the deposited DOI and publication check. The [navigation policy](current-navigation.md) preserves earlier release files and review instructions.
+The sealed November 1 archive preserves observations recorded before the November 1 Zenodo deposit. Its README and verification record therefore precede the publication receipt. Read the [later receipt](zenodo-publication-2026-11-01.md) for the deposited DOI and publication check. The [navigation policy](current-navigation.md) preserves earlier release files and review instructions.
 
-The November 8 revision is available here; the November 1 edition remains deposited on Zenodo. Neither repository availability nor historical processing records establish public arXiv announcement, acceptance or peer review. [Dated status](../RESEARCH_STATUS.md).
+The November 8 revision record documents an earlier processing checkpoint. Use the Zenodo record for the published preprint DOI. Neither the deposit nor the processing history establishes a public arXiv announcement, acceptance or peer review. [Research status](../RESEARCH_STATUS.md).
 
 ## Questions for a substantive review
 
